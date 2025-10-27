@@ -1,0 +1,24 @@
+# Flask Configuration
+SECRET_KEY=your-secret-key-change-this-in-production
+MONGO_URI=mongodb://localhost:27017/contact_app
+
+# Flask-Mail Configuration
+# For Gmail
+MAIL_SERVER=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USE_TLS=true
+MAIL_USERNAME=your-email@gmail.com
+MAIL_PASSWORD=your-app-password
+
+# For other email providers, adjust these settings:
+# MAIL_SERVER=smtp.your-provider.com
+# MAIL_PORT=587
+# MAIL_USE_TLS=true
+# MAIL_USERNAME=your-email@your-provider.com
+# MAIL_PASSWORD=your-password
+
+# Instructions:
+# 1. Copy this file to .env
+# 2. Update the values above with your actual configuration
+# 3. For Gmail, you'll need to use an App Password instead of your regular password
+# 4. Make sure to add .env to your .gitignore file to keep sensitive information secure
